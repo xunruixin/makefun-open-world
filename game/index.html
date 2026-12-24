@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Wilds — 5 regions, 24 quests, 18 creatures, 12 skills, 3 endings</title>
+<meta name="description" content="An original offline open-world browser game: relight five region beacons, complete 24 quests, face 18 creature types and the Mist King.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #141832;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #game { display: block; width: 100vw; height: 100vh; cursor: crosshair; touch-action: none; }
+  #fallback { color: #f2ead8; padding: 32px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Emberfall Wilds game canvas"></canvas>
+<noscript><div id="fallback">Emberfall Wilds needs JavaScript. It runs fully offline — no downloads, no accounts.</div></noscript>
+<script src="js/data.js"></script>
+<script src="js/world.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/player.js"></script>
+<script src="js/npc.js"></script>
+<script src="js/creatures.js"></script>
+<script src="js/render.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
